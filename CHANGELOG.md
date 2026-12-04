@@ -16,6 +16,18 @@
 
 ## 简体中文
 
+### 0.2.3-alpha.3-20261204.1 · 2026-12-04
+
+- 同步上游 `deepseek-harness` master 至 `841f76d3`（`0.2.3-alpha.3`）。
+- 工具改名：`tool-document` 行提供 `document_render`、`document_convert` 与
+  `document_recalculate`；旧 Session 记录的 `office_*` 名称仍可激活这些工具。
+- 内置预置组合默认在 `edit` 旁提供 `apply_patch`；预置声明与 Web profile 保持逐字一致。
+- 工具执行器改为根工具注册表（`tool-registry-native`、`tool-registry-ptc`），
+  PTC 默认使用 scoped REPL。
+- 可选 SQLite Session 存储改为事件逐行存储，并支持归档空闲 Session 与按需压缩。
+- 保留 `/plugin`、`dsh-tui plugin`、Shift+Tab 权限循环、Ctrl+E 推理强度、
+  启动更新检测、`/sessions`、首次启动设置与 `/account`。
+
 ### 0.2.2-rc.4-20261118.5 · 2026-11-18
 
 - 新增 `/plugin`：Session tab 管理当前会话挂载的插件组件，Global tab 管理 profile 组合包。
@@ -125,6 +137,21 @@
 ## English
 
 ## English
+
+### 0.2.3-alpha.3-20261204.1 · 2026-12-04
+
+- Synced upstream `deepseek-harness` master to `841f76d3` (`0.2.3-alpha.3`).
+- Office tools are renamed: the `tool-document` row exposes `document_render`,
+  `document_convert`, and `document_recalculate`; Sessions recorded with the
+  earlier `office_*` names still activate them.
+- The shipped presets offer `apply_patch` beside `edit` by default, and the
+  shipped preset declarations now match the Web profile byte for byte.
+- Tool executors became root tool registries (`tool-registry-native`,
+  `tool-registry-ptc`), and PTC runs the scoped REPL by default.
+- The opt-in SQLite Session store keeps one row per event, and idle Sessions
+  can be archived while the store is compacted on demand.
+- Keeps `/plugin`, `dsh-tui plugin`, Shift+Tab permission cycling, Ctrl+E
+  effort, startup update checks, `/sessions`, first-run setup, and `/account`.
 
 ### 0.2.2-rc.4-20261118.5 · 2026-11-18
 
