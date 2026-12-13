@@ -6,15 +6,13 @@
 
 ## 简体中文
 
-## 简体中文
+### 0.3.0-rc.1-20261214.1 · 2026-12-14
 
-## 简体中文
-
-## 简体中文
-
-## 简体中文
-
-## 简体中文
+- 同步上游 `deepseek-harness` master 至 `bb6cdc38`（`dsh-v0.3.0-rc.1`）。
+- 修复启动告警 `cordis-inspect-providers (@deepseek-ai/dsh-tool-cordis/host): failed to import`：移除已退役的 Host 行并改为按 `id` 覆盖 `dsh-base` 的 `agent-preset-registry`。
+- 新增第五个内置预置组合 `chat`（支持 `--preset chat` 与 `/preset chat`），并与 Web profile 全部 5 个预置声明保持逐字一致。
+- 迁移 Session 历史与投影读取至 `getProjections`、`getProjectionsFromCache` 与 `ReadonlySessionData.readEvents()`，并适配 `@earendil-works/pi-tui` 1.9.0。
+- 保留 `/plugin`、`dsh-tui plugin`、Shift+Tab 权限循环、Ctrl+E 推理强度、启动更新检测、`/sessions`、首次启动设置、`/account` 与 `/team`。
 
 ### 0.2.3-alpha.3-20261204.1 · 2026-12-04
 
@@ -128,15 +126,13 @@
 
 ## English
 
-## English
+### 0.3.0-rc.1-20261214.1 · 2026-12-14
 
-## English
-
-## English
-
-## English
-
-## English
+- Synced upstream `deepseek-harness` master to `bb6cdc38` (`dsh-v0.3.0-rc.1`).
+- Fixed the startup warning `cordis-inspect-providers (@deepseek-ai/dsh-tool-cordis/host): failed to import` by removing the retired Host row and patching `agent-preset-registry` in place over `dsh-base`.
+- Added the fifth shipped agent preset `chat` (`--preset chat` and `/preset chat`) and resynced all five preset declarations byte-for-byte with the Web profile.
+- Migrated TUI Session history and projection reads to `getProjections`, `getProjectionsFromCache`, and `ReadonlySessionData.readEvents()`, and updated layout components for `@earendil-works/pi-tui` 1.9.0.
+- Keeps `/plugin`, `dsh-tui plugin`, Shift+Tab permission cycling, Ctrl+E effort, startup update checks, `/sessions`, first-run setup, `/account`, and `/team`.
 
 ### 0.2.3-alpha.3-20261204.1 · 2026-12-04
 
