@@ -6,6 +6,16 @@
 
 ## 简体中文
 
+### 0.3.0-rc.2-20261214.1 · 2026-12-14
+
+- 同步上游 `deepseek-harness` master 至 `5cbf6b8d`（`dsh-v0.3.0-rc.2` 与 `@earendil-works/pi-ai` 1.10.0），并将 TUI 组件包升级至 `0.3.0-rc.2`。
+- 新增 `/btw <question>` 临时旁路问答卡片：无需打断正在运行的 Agent 轮次即可流式回答并调用只读工具（`read`、`grep`、`glob`、`web_search`、`web_fetch`），不写入 Session 历史；支持无参数 `/btw` 重新展开最近回答、`Tab` 展开/折叠、展开后 `↑/↓` 与 `PgUp/PgDn` 滚动、空白输入框下 `←/→` 翻看历史与 `Enter` 关闭，以及 `Esc` / `Ctrl+C` 优先取消或收起卡片。
+- `Ctrl+R`（`/reasoning`）与 `Ctrl+O`（`/cards`）切换时原地重绘会话（含 `inline` 滚动锚点重置），不再追加 `Reasoning visibility: ...` / `Tool cards: ...` 提示行；两者保持相互独立，底栏新增 `工具卡 <模式>`（`cards <mode>`），`/config` → 终端显示 实时展示当前本地化值。
+- `/permission` 与 `/config` → 权限 选择会持久化到 profile 的 `permission.defaultPreset` 供新会话默认使用；`Shift+Tab` 仍仅作用于当前会话，`--resume` 保持会话自身记录的权限模式。
+- 正常退出恢复终端屏幕后打印区分安装渠道的恢复命令（预构建为 `dsh-tui --resume <session-id>`，源码为 `dsh tui --resume <session-id>`）。
+- 推理强度切换快捷键由 `Ctrl+E` 调整为 `Ctrl+T`（输入框与 `/model` 一致），恢复 `Ctrl+E` 跳到行尾的编辑行为。
+- 基于功能分支合并提交 `20bd5f5dca`（功能提交 `53b2205a01`）构建，保留交互式 `!` / `!!` Bash 模式、`chat` 预置、`/plugin`、`dsh-tui plugin`、启动更新检测、`/sessions`、首次启动设置、`/account` 与 `/team`。
+
 ### 0.3.0-rc.1-20261214.2 · 2026-12-14
 
 - 新增交互式 `!` / `!!` Bash 模式：空白 `dsh>` 提示符下按 `!` 进入 `!>`（以完整宿主权限在当前会话工作目录中执行命令、实时流式渲染 `$ <command>` 卡片，并把 `<user-bash-command>` 结果排队注入下一轮 Agent 上下文）；再按 `!` 切换到 `!!>` 本地模式（不加入上下文）。
@@ -132,6 +142,16 @@
 ---
 
 ## English
+
+### 0.3.0-rc.2-20261214.1 · 2026-12-14
+
+- Synced upstream `deepseek-harness` master to `5cbf6b8d` (`dsh-v0.3.0-rc.2` and `@earendil-works/pi-ai` 1.10.0) and bumped TUI packages to `0.3.0-rc.2`.
+- Added `/btw <question>` ephemeral side-question card above the composer: streams answers and read-only tools (`read`, `grep`, `glob`, `web_search`, `web_fetch`) without interrupting a running Agent turn or writing to Session history; supports bare `/btw` to reopen the latest answer, `Tab` to expand/collapse, `↑/↓` and `PgUp/PgDn` scrolling when expanded, `←/→` history navigation and `Enter` dismiss on an empty composer, and `Esc` / `Ctrl+C` to cancel or dismiss before touching a running turn.
+- Silent full-session redraw for `Ctrl+R` (`/reasoning`) and `Ctrl+O` (`/cards`), including `inline` scrollback re-anchoring without appending `Reasoning visibility: ...` or `Tool cards: ...` notices; both controls stay independent, the status footer shows `cards <mode>`, and `/config` → Terminal display shows live localized values.
+- `/permission` and `/config` → Permissions persist eligible presets to the profile's `permission.defaultPreset` for new Sessions, while `Shift+Tab` stays current-Session-only and `--resume` preserves each Session's recorded permission.
+- Clean exit prints the channel-aware `--resume` command (`dsh-tui --resume <session-id>` for prebuilt installs, `dsh tui --resume <session-id>` from source) after restoring the terminal screen.
+- Moved the reasoning-effort shortcut from `Ctrl+E` to `Ctrl+T` in both the composer and `/model` so `Ctrl+E` keeps its standard line-end editing behavior.
+- Built from feature merge `20bd5f5dca` (feature commit `53b2205a01`), retaining interactive `!` / `!!` Bash mode, `chat` preset, `/plugin`, `dsh-tui plugin`, startup update checks, `/sessions`, first-run setup, `/account`, and `/team`.
 
 ### 0.3.0-rc.1-20261214.2 · 2026-12-14
 
