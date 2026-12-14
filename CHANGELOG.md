@@ -6,6 +6,13 @@
 
 ## 简体中文
 
+### 0.3.0-rc.1-20261214.2 · 2026-12-14
+
+- 新增交互式 `!` / `!!` Bash 模式：空白 `dsh>` 提示符下按 `!` 进入 `!>`（以完整宿主权限在当前会话工作目录中执行命令、实时流式渲染 `$ <command>` 卡片，并把 `<user-bash-command>` 结果排队注入下一轮 Agent 上下文）；再按 `!` 切换到 `!!>` 本地模式（不加入上下文）。
+- 支持空白提示符下按 `Backspace` 逐级退回（`!!>` → `!>` → `dsh>`），按 `Esc` 或 `Ctrl+C` 取消 Bash 编辑或终止正在运行的 Bash 子进程，且不会误伤运行中的 Agent 轮次。
+- Bash 模式下屏蔽以 `/` 开头路径的斜杠命令补全并保留 `@` 工作区文件补全，`--resume` / `/resume` 回放自动还原为 `UserBashBlock`。
+- 基于功能分支提交 `b955ece960` 构建，包含 `0.3.0-rc.1-20261214.1` 全部能力。
+
 ### 0.3.0-rc.1-20261214.1 · 2026-12-14
 
 - 同步上游 `deepseek-harness` master 至 `bb6cdc38`（`dsh-v0.3.0-rc.1`）。
@@ -125,6 +132,13 @@
 ---
 
 ## English
+
+### 0.3.0-rc.1-20261214.2 · 2026-12-14
+
+- Added interactive `!` / `!!` Bash mode: press `!` on an empty `dsh>` prompt to enter `!>` (runs in the Session working directory with full host access, streams into a `$ <command>` card, and queues a `<user-bash-command>` message into Agent context for the next turn); press `!` again for `!!>` local-only mode (excluded from context).
+- Press `Backspace` on an empty prompt to step back (`!!>` → `!>` → `dsh>`), or `Esc` / `Ctrl+C` to cancel Bash editing or terminate a running Bash subprocess without interrupting a running Agent turn.
+- Suppresses slash-command autocomplete on leading Unix paths in Bash mode while preserving `@` workspace mentions, and replays `<user-bash-command>` envelopes as `UserBashBlock` cards on `--resume` / `/resume`.
+- Built from feature commit `b955ece960`, retaining all `0.3.0-rc.1-20261214.1` capabilities.
 
 ### 0.3.0-rc.1-20261214.1 · 2026-12-14
 
