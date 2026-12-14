@@ -6,6 +6,13 @@
 
 ## 简体中文
 
+### 0.3.0-rc.2-20261215.1 · 2026-12-15
+
+- ci(tui): use clang+lld for macOS cross-addon and avoid help pipe EPIPE (`76a319800b`)
+- perf(tui): speed up session resume startup, transcript rendering, and SEA packaging (`7abe6b40d1`)
+- feat(tui): add /rewind conversation rewind with Esc Esc shortcut and Linux-hosted macOS release cross-build (`254ba56071`)
+- ci(tui): automate multi-platform release and Homebrew tap updates (`1ad100a163`)
+- 基于提交 `76a319800b`（上游版本 `0.3.0-rc.2`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.2-20261214.1 · 2026-12-14
 
 - 同步上游 `deepseek-harness` master 至 `5cbf6b8d`（`dsh-v0.3.0-rc.2` 与 `@earendil-works/pi-ai` 1.10.0），并将 TUI 组件包升级至 `0.3.0-rc.2`。
@@ -143,6 +150,13 @@
 
 ## English
 
+### 0.3.0-rc.2-20261215.1 · 2026-12-15
+
+- ci(tui): use clang+lld for macOS cross-addon and avoid help pipe EPIPE (`76a319800b`)
+- perf(tui): speed up session resume startup, transcript rendering, and SEA packaging (`7abe6b40d1`)
+- feat(tui): add /rewind conversation rewind with Esc Esc shortcut and Linux-hosted macOS release cross-build (`254ba56071`)
+- ci(tui): automate multi-platform release and Homebrew tap updates (`1ad100a163`)
+- Automatically built and updated four-platform prebuilt archives from commit `76a319800b` (upstream version `0.3.0-rc.2`).
 ### 0.3.0-rc.2-20261214.1 · 2026-12-14
 
 - Synced upstream `deepseek-harness` master to `5cbf6b8d` (`dsh-v0.3.0-rc.2` and `@earendil-works/pi-ai` 1.10.0) and bumped TUI packages to `0.3.0-rc.2`.
