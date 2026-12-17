@@ -6,6 +6,12 @@
 
 ## 简体中文
 
+### 0.3.0-rc.3-20261217.1 · 2026-12-17
+
+- ci(tui): use git log -n --first-parent in release notes to avoid SIGPIPE on upstream merges (`35d9f9eca2`)
+- Merge upstream master d87fa15e into feat/tui-interaction-upgrade (`5ae678aba2`)
+- feat(tui): add /new command to start a fresh Session in place (`deb201eb9d`)
+- 基于提交 `35d9f9eca2`（上游版本 `0.3.0-rc.3`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.2-20261217.1 · 2026-12-17
 
 - feat(tui): overhaul plan mode UX with scrollable review, inline feedback, editor view, and Shift+Tab cycling (`6a1e8a3de0`)
@@ -154,6 +160,12 @@
 
 ## English
 
+### 0.3.0-rc.3-20261217.1 · 2026-12-17
+
+- ci(tui): use git log -n --first-parent in release notes to avoid SIGPIPE on upstream merges (`35d9f9eca2`)
+- Merge upstream master d87fa15e into feat/tui-interaction-upgrade (`5ae678aba2`)
+- feat(tui): add /new command to start a fresh Session in place (`deb201eb9d`)
+- Automatically built and updated four-platform prebuilt archives from commit `35d9f9eca2` (upstream version `0.3.0-rc.3`).
 ### 0.3.0-rc.2-20261217.1 · 2026-12-17
 
 - feat(tui): overhaul plan mode UX with scrollable review, inline feedback, editor view, and Shift+Tab cycling (`6a1e8a3de0`)
