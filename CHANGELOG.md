@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.2-20261217.1 · 2026-12-17
+
+- feat(tui): overhaul plan mode UX with scrollable review, inline feedback, editor view, and Shift+Tab cycling (`6a1e8a3de0`)
+- 基于提交 `6a1e8a3de0`（上游版本 `0.3.0-rc.2`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.2-20261215.1 · 2026-12-15
 
 - ci(tui): use clang+lld for macOS cross-addon and avoid help pipe EPIPE (`76a319800b`)
@@ -150,6 +154,10 @@
 
 ## English
 
+### 0.3.0-rc.2-20261217.1 · 2026-12-17
+
+- feat(tui): overhaul plan mode UX with scrollable review, inline feedback, editor view, and Shift+Tab cycling (`6a1e8a3de0`)
+- Automatically built and updated four-platform prebuilt archives from commit `6a1e8a3de0` (upstream version `0.3.0-rc.2`).
 ### 0.3.0-rc.2-20261215.1 · 2026-12-15
 
 - ci(tui): use clang+lld for macOS cross-addon and avoid help pipe EPIPE (`76a319800b`)
