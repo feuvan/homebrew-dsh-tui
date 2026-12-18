@@ -1,26 +1,26 @@
 class DshTui < Formula
   desc "DeepSeek Harness terminal UI fork (prebuilt runtime)"
   homepage "https://github.com/feuvan/deepseek-harness"
-  version "0.3.0-rc.3-20261217.1"
+  version "0.3.0-rc.4-20261218.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.3-20261217.1/dsh-tui-0.3.0-rc.3-20261217.1-macos-arm64.tar.gz"
-      sha256 "50b29cf353587d6e81fa7b98787cf86d79a864df7bd18898f2f79346db5cacde"
+      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.4-20261218.1/dsh-tui-0.3.0-rc.4-20261218.1-macos-arm64.tar.gz"
+      sha256 "36047fd211e1bcb6b69c6525f87db55e97bcaa65f3e246826cda596597ea5908"
     else
-      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.3-20261217.1/dsh-tui-0.3.0-rc.3-20261217.1-macos-x64.tar.gz"
-      sha256 "e2d8a4a80f96c5fe14801665bc5204ea3c3d9abeff39a7061c5a017469d9227f"
+      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.4-20261218.1/dsh-tui-0.3.0-rc.4-20261218.1-macos-x64.tar.gz"
+      sha256 "39818c967503b7641684297e70f410a3170ba648841eef9d258337c7c078cf2f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.3-20261217.1/dsh-tui-0.3.0-rc.3-20261217.1-linux-arm64.tar.gz"
-      sha256 "67f839144625f2d45e264f64565872203fc40dd7c491885ed37d60b951cb5022"
+      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.4-20261218.1/dsh-tui-0.3.0-rc.4-20261218.1-linux-arm64.tar.gz"
+      sha256 "13f997c91625255b0009a3ade30a04e3182f3709668988017df7d4c34b300080"
     else
-      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.3-20261217.1/dsh-tui-0.3.0-rc.3-20261217.1-linux-x64.tar.gz"
-      sha256 "a82faf1909f51fa60a3084f1b1615612ba81869de1488c33675c9c1a70d9a23a"
+      url "https://github.com/feuvan/deepseek-harness/releases/download/dsh-tui-v0.3.0-rc.4-20261218.1/dsh-tui-0.3.0-rc.4-20261218.1-linux-x64.tar.gz"
+      sha256 "8c959a62dab7166dd4914774959119f5fa08b94a0047e6942135641548e29c65"
     end
   end
 

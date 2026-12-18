@@ -6,6 +6,11 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261218.1 · 2026-12-18
+
+- Merge upstream master 9e7a0955 into feat/tui-interaction-upgrade (`87a64cdb42`)
+- feat(tui): add OSC 7501 rev 0.4 program status reporting (`02ba47c32e`)
+- 基于提交 `87a64cdb42`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.3-20261217.1 · 2026-12-17
 
 - ci(tui): use git log -n --first-parent in release notes to avoid SIGPIPE on upstream merges (`35d9f9eca2`)
@@ -160,6 +165,11 @@
 
 ## English
 
+### 0.3.0-rc.4-20261218.1 · 2026-12-18
+
+- Merge upstream master 9e7a0955 into feat/tui-interaction-upgrade (`87a64cdb42`)
+- feat(tui): add OSC 7501 rev 0.4 program status reporting (`02ba47c32e`)
+- Automatically built and updated four-platform prebuilt archives from commit `87a64cdb42` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.3-20261217.1 · 2026-12-17
 
 - ci(tui): use git log -n --first-parent in release notes to avoid SIGPIPE on upstream merges (`35d9f9eca2`)
