@@ -10,8 +10,8 @@
 
 - 同步上游 `deepseek-harness` master 至 `9e7a0955`（`dsh-v0.3.0-rc.4`），移除已退役的 `workflow` 与 `Ralph` 工具引用，重新同步 TUI 五个内置预置声明与 Web profile 保持逐字节一致，并将 TUI 组件包统一升级至 `0.3.0-rc.4`。
 - 新增 **OSC 7501（Program Status Protocol, rev 0.4）** 终端状态上报：启动时发送 `OSC 7501 ; ?` 进行特性探测与 `states`/`kinds` 能力协商（未回复时静默不发射，不依赖 `TERM` 嗅探）。
-- 主会话与子智能体状态实时映射：上报根记录（`app=dsh`）的 `idle`、`working`（含运行中工具或处理阶段摘要及 `todo` 完成百分比 `progress`）、`blocked`（区分 `permission`、`question`、`auth` 三类 `kind`）、`done` 与 `error`；同时由 `dsh-tui-agent-team` 为活跃子智能体上报 `subagent/...` 独立子记录（最多 32 条活跃子记录，超出按 LRU 淘汰并发送 `state=clear`）。
-- 新增实时配置与诊断：支持在 `/config` → 终端显示 中即时切换 `programStatus`（`auto` / `off`，默认 `auto`），在 `/terminal` 面板展示协商状态、支持集合与当前上报计数，并在正常退出、挂起（`Ctrl+Z`）或致命异常关闭时自动发送 `state=clear` 清理终端状态。
+- 主会话与子智能体状态实时映射：上报根记录（`app=dsh`）的 `idle`、`working`（含运行中工具或处理阶段摘要及 `todo` 完成百分比 `progress`）、`blocked`（区分 `permission`、`question`、`auth` 三类 `kind`）、`done` 与 `error`；同时由 `dsh-tui-agent-team` 为活跃子智能体上报 `subagent/...` 独立子记录（最多 63 条子记录、连同根记录共 64 条，超出按 LRU 淘汰并发送 `state=clear`）。
+- 新增实时配置与诊断：支持在 `/config` → 终端显示 中即时切换 `programStatus`（`auto` / `always` / `off`，默认 `auto`），在 `/terminal` 面板展示协商状态、支持集合与当前上报计数；正常退出或挂起时自动为非终态记录发送 `state=clear` 并保留终态 `done` / `error` 根记录，致命异常关闭时写入 `state=error` 根记录。
 - 基于功能分支合并提交 `87a64cdb42`（功能提交 `02ba47c32e`）自动构建并更新四平台预构建归档。
 
 ### 0.3.0-rc.3-20261217.1 · 2026-12-17
@@ -172,8 +172,8 @@
 
 - Synced upstream `deepseek-harness` master to `9e7a0955` (`dsh-v0.3.0-rc.4`), removed retired `workflow` and `Ralph` tool references, resynchronized all five shipped TUI preset declarations byte-for-byte with the Web profile, and bumped TUI packages to `0.3.0-rc.4`.
 - Added **OSC 7501 (Program Status Protocol, rev 0.4)** terminal status reporting: sends `OSC 7501 ; ?` feature detection on interactive startup and negotiates `states` and `kinds` from the terminal reply without `TERM` sniffing (staying silent on terminals that do not reply).
-- Live root and subagent status records: reports root (`app=dsh`) `idle`, `working` (with active tool or turn activity summary and `todo` completion `progress`), `blocked` (`permission`, `question`, and `auth` kinds), `done`, and `error` transitions, plus per-subagent `subagent/...` child records via `dsh-tui-agent-team` (bounded to 32 active child records with LRU `state=clear` eviction).
-- Live toggle, diagnostics, and teardown cleanup: exposes `programStatus` (`auto` / `off`, default `auto`) in `/config` → Terminal display, reports negotiated protocol status and record counts in `/terminal`, and emits `state=clear` on clean exit, suspend (`Ctrl+Z`), and fatal shutdown.
+- Live root and subagent status records: reports root (`app=dsh`) `idle`, `working` (with active tool or turn activity summary and `todo` completion `progress`), `blocked` (`permission`, `question`, and `auth` kinds), `done`, and `error` transitions, plus per-subagent `subagent/...` child records via `dsh-tui-agent-team` (bounded to 63 child records — 64 total including root — with LRU `state=clear` eviction).
+- Live toggle, diagnostics, and teardown cleanup: exposes `programStatus` (`auto` / `always` / `off`, default `auto`) in `/config` → Terminal display, reports negotiated protocol status and record counts in `/terminal`, clears non-terminal records with `state=clear` on clean exit while preserving surviving `done` / `error` root records, and writes a surviving `state=error` root record on fatal shutdown.
 - Automatically built and updated four-platform prebuilt archives from merge commit `87a64cdb42` (feature commit `02ba47c32e`, upstream version `0.3.0-rc.4`).
 
 ### 0.3.0-rc.3-20261217.1 · 2026-12-17
