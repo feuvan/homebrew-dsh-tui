@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261221.2 · 2026-12-21
+
+- fix(plugin-manager): recover from pnpm store changes and failed installs (`0668aec1f1`)
+- 基于提交 `0668aec1f1`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261221.1 · 2026-12-21
 
 - feat(tui): align work details, add two-state Ctrl+O, reuse shared runtime (`8db700333f`)
@@ -172,6 +176,10 @@
 
 ## English
 
+### 0.3.0-rc.4-20261221.2 · 2026-12-21
+
+- fix(plugin-manager): recover from pnpm store changes and failed installs (`0668aec1f1`)
+- Automatically built and updated four-platform prebuilt archives from commit `0668aec1f1` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.4-20261221.1 · 2026-12-21
 
 - feat(tui): align work details, add two-state Ctrl+O, reuse shared runtime (`8db700333f`)
