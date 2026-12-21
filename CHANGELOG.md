@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261221.1 · 2026-12-21
+
+- feat(tui): align work details, add two-state Ctrl+O, reuse shared runtime (`8db700333f`)
+- 基于提交 `8db700333f`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261218.1 · 2026-12-18
 
 - 同步上游 `deepseek-harness` master 至 `9e7a0955`（`dsh-v0.3.0-rc.4`），移除已退役的 `workflow` 与 `Ralph` 工具引用，重新同步 TUI 五个内置预置声明与 Web profile 保持逐字节一致，并将 TUI 组件包统一升级至 `0.3.0-rc.4`。
@@ -168,6 +172,10 @@
 
 ## English
 
+### 0.3.0-rc.4-20261221.1 · 2026-12-21
+
+- feat(tui): align work details, add two-state Ctrl+O, reuse shared runtime (`8db700333f`)
+- Automatically built and updated four-platform prebuilt archives from commit `8db700333f` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.4-20261218.1 · 2026-12-18
 
 - Synced upstream `deepseek-harness` master to `9e7a0955` (`dsh-v0.3.0-rc.4`), removed retired `workflow` and `Ralph` tool references, resynchronized all five shipped TUI preset declarations byte-for-byte with the Web profile, and bumped TUI packages to `0.3.0-rc.4`.
