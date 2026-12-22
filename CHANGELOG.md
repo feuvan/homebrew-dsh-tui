@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261222.1 · 2026-12-22
+
+- feat(tui): clear composer draft with double Esc (`ae4fbcdaf8`)
+- 基于提交 `ae4fbcdaf8`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261221.2 · 2026-12-21
 
 - fix(plugin-manager): recover from pnpm store changes and failed installs (`0668aec1f1`)
@@ -176,6 +180,10 @@
 
 ## English
 
+### 0.3.0-rc.4-20261222.1 · 2026-12-22
+
+- feat(tui): clear composer draft with double Esc (`ae4fbcdaf8`)
+- Automatically built and updated four-platform prebuilt archives from commit `ae4fbcdaf8` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.4-20261221.2 · 2026-12-21
 
 - fix(plugin-manager): recover from pnpm store changes and failed installs (`0668aec1f1`)

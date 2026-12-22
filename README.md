@@ -48,7 +48,7 @@ dsh-tui
 
 ### 版本与更新日志
 
-当前版本：`0.3.0-rc.4-20261221.2`
+当前版本：`0.3.0-rc.4-20261222.1`
 
 完整变更见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -110,7 +110,7 @@ and its own `~/.dsh/profiles/tui` profile.
 
 ### Version and changelog
 
-Current version: `0.3.0-rc.4-20261221.2`
+Current version: `0.3.0-rc.4-20261222.1`
 
 See [CHANGELOG.md](CHANGELOG.md) for the full history.
 
