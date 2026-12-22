@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261222.2 · 2026-12-22
+
+- feat(tui): hint Ctrl+O expansion and empty-prompt rewind (`c649eb8907`)
+- 基于提交 `c649eb8907`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261222.1 · 2026-12-22
 
 - feat(tui): clear composer draft with double Esc (`ae4fbcdaf8`)
@@ -180,6 +184,10 @@
 
 ## English
 
+### 0.3.0-rc.4-20261222.2 · 2026-12-22
+
+- feat(tui): hint Ctrl+O expansion and empty-prompt rewind (`c649eb8907`)
+- Automatically built and updated four-platform prebuilt archives from commit `c649eb8907` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.4-20261222.1 · 2026-12-22
 
 - feat(tui): clear composer draft with double Esc (`ae4fbcdaf8`)
