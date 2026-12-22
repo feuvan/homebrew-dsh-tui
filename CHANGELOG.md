@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.3.0-rc.4-20261222.3 · 2026-12-22
+
+- feat(tui): align file paste with Antigravity (`23bfd6743e`)
+- 基于提交 `23bfd6743e`（上游版本 `0.3.0-rc.4`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261222.2 · 2026-12-22
 
 - feat(tui): hint Ctrl+O expansion and empty-prompt rewind (`c649eb8907`)
@@ -184,6 +188,10 @@
 
 ## English
 
+### 0.3.0-rc.4-20261222.3 · 2026-12-22
+
+- feat(tui): align file paste with Antigravity (`23bfd6743e`)
+- Automatically built and updated four-platform prebuilt archives from commit `23bfd6743e` (upstream version `0.3.0-rc.4`).
 ### 0.3.0-rc.4-20261222.2 · 2026-12-22
 
 - feat(tui): hint Ctrl+O expansion and empty-prompt rewind (`c649eb8907`)
