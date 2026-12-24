@@ -6,6 +6,11 @@
 
 ## 简体中文
 
+### 0.4.0-alpha.1-20261224.2 · 2026-12-24
+
+- feat(tui): split terminal features into plugins and share lifecycle (`0bc90ad257`)
+- chore(tui): require pi-tui 1.11.0 (`8e6621a7ce`)
+- 基于提交 `0bc90ad257`（上游版本 `0.4.0-alpha.1`）自动构建并更新四平台预构建归档。
 ### 0.4.0-alpha.1-20261224.1 · 2026-12-24
 
 - Merge tag 'dsh-v0.4.0-alpha.1' into feat/tui-interaction-upgrade (`237d3536ec`)
@@ -192,6 +197,11 @@
 
 ## English
 
+### 0.4.0-alpha.1-20261224.2 · 2026-12-24
+
+- feat(tui): split terminal features into plugins and share lifecycle (`0bc90ad257`)
+- chore(tui): require pi-tui 1.11.0 (`8e6621a7ce`)
+- Automatically built and updated four-platform prebuilt archives from commit `0bc90ad257` (upstream version `0.4.0-alpha.1`).
 ### 0.4.0-alpha.1-20261224.1 · 2026-12-24
 
 - Merge tag 'dsh-v0.4.0-alpha.1' into feat/tui-interaction-upgrade (`237d3536ec`)
