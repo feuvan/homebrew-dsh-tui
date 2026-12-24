@@ -6,6 +6,10 @@
 
 ## 简体中文
 
+### 0.4.0-alpha.1-20261224.1 · 2026-12-24
+
+- Merge tag 'dsh-v0.4.0-alpha.1' into feat/tui-interaction-upgrade (`237d3536ec`)
+- 基于提交 `237d3536ec`（上游版本 `0.4.0-alpha.1`）自动构建并更新四平台预构建归档。
 ### 0.3.0-rc.4-20261222.3 · 2026-12-22
 
 - feat(tui): align file paste with Antigravity (`23bfd6743e`)
@@ -188,6 +192,10 @@
 
 ## English
 
+### 0.4.0-alpha.1-20261224.1 · 2026-12-24
+
+- Merge tag 'dsh-v0.4.0-alpha.1' into feat/tui-interaction-upgrade (`237d3536ec`)
+- Automatically built and updated four-platform prebuilt archives from commit `237d3536ec` (upstream version `0.4.0-alpha.1`).
 ### 0.3.0-rc.4-20261222.3 · 2026-12-22
 
 - feat(tui): align file paste with Antigravity (`23bfd6743e`)
